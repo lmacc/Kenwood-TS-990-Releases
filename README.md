@@ -32,9 +32,56 @@ from home there is the **TS-990S Remote Relay**: a small program on a
 Raspberry Pi or a Windows PC beside the radio that sends both receivers'
 sound to your laptop and your transmit audio back.
 
-## New in 1.0.4
+## New in 1.0.5
 
-### The EQ RACK
+### Updates from inside the app
+
+The app now looks for a new version a minute after it starts, and every
+six hours while it is open. When there is one, a window shows what is new
+in it. **INSTALL** downloads it, checks it against the checksum published
+with the release, and installs it: the app closes for the installer and
+opens again when it is done, with your settings and logbook kept.
+It never installs while you transmit. **ABOUT** has **CHECK NOW** and the
+**Check for updates** switch. On a Mac the key is **DOWNLOAD**, and the new
+disk image comes down in your browser.
+
+### The SPE amplifier's own screen
+
+<img src="docs/images/amp-key.png" alt="The AMP key" width="116"> &nbsp; <img src="docs/images/amp-screen.png" alt="The amplifier's own screen" width="306">
+
+*The AMP key on the top bar is lit while the amplifier is switched on. Click
+it and the amplifier's own screen opens in a small window, just as the
+amplifier shows it, with its lamps. Drag it to any clear space and it opens
+there again next time. Hold AMP for its settings.*
+
+![The amplifier's front panel](docs/images/amp-front-panel.png)
+
+*Click the screen and the amplifier's front panel opens in a window of its
+own: the screen large in the middle, its keys and lamps either side, laid
+out like the model that is answering. Work its menus there as you would at
+the amplifier. Shown here: a real Expert 1.3K-FA in standby on 40 m.*
+
+![Connections, Amplifier](docs/images/amp-connections.png)
+
+*Connections > Amplifier: the amplifier's port, and keys to follow the
+radio's band, go to standby when the app closes and stop the transmitter on
+an alarm.*
+
+### Your transmit signal on the scope
+
+While you transmit, the bandscope now shows the audio you send, at your
+transmit frequency and on the side your mode puts it, where the radio shows
+nothing of its own.
+
+Fixed: connecting to an SPE Expert amplifier no longer switches it on, with
+clearer messages when its port is wrong or in use; and opening the VST HOST
+no longer closes the app on some computers.
+
+> **Version 1.0.5 has to be installed by hand.** Run its installer: it
+> installs over your current version and keeps your settings and logbook.
+> From 1.0.5 on, the app offers each new version and installs it for you.
+
+## The EQ RACK, new in 1.0.4
 
 ![The EQ RACK](docs/images/eq-rack.png)
 
@@ -52,20 +99,6 @@ LINE IN 3 goes through GATE, EQ and LIMITER and out of its LINE 1 + LINE 2.*
 *Click a unit and it opens in a window of its own, with your voice live on
 its picture. Point at a style and the picture shows what it would do before
 you click it.*
-
-### SPE Expert amplifiers
-
-![The AMP window](docs/images/amp-window.png)
-
-*An SPE Expert 1.3K-FA, 1.5K-FA or 2K-FA on its own USB or RS-232 port. The
-AMP key on the top bar opens its window: OPERATE, TUNE, PWR, ANT, IN and OFF,
-with its output, its SWR and its link lamp.*
-
-![Connections, Amplifier](docs/images/amp-connections.png)
-
-*Connections > Amplifier: the amplifier's port, and keys to follow the
-radio's band, go to standby when the app closes and stop the transmitter on
-an alarm.*
 
 ## A closer look
 
