@@ -32,7 +32,13 @@ from home there is the **TS-990S Remote Relay**: a small program on a
 Raspberry Pi or a Windows PC beside the radio that sends both receivers'
 sound to your laptop and your transmit audio back.
 
-## New in 1.0.5
+## New in 1.0.6
+
+**The EQ RACK asks less of slower computers.** Its windows draw only what
+has changed, so an open EQ RACK leaves your computer free while nobody is
+talking, and plugins keep their timing on a busy computer.
+
+## In 1.0.5
 
 ### Updates from inside the app
 
