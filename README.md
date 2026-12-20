@@ -32,7 +32,22 @@ from home there is the **TS-990S Remote Relay**: a small program on a
 Raspberry Pi or a Windows PC beside the radio that sends both receivers'
 sound to your laptop and your transmit audio back.
 
-## New in 1.0.6
+## New in 1.0.7
+
+- **RADE V2 for FreeDV**, beside the RADE most stations use today: much
+  narrower, better on weak signals, your callsign sent all through the
+  over, and a hint for which way to tune. The mode key reads **RADEV1** and
+  **RADEV2**, as FreeDV 3 does.
+- **Shape what you hear:** the EQ RACK has a **RECEIVE** side for the
+  radio's audio, keeping the main and sub bands apart, and the VST HOST gets
+  **Receiver**, **Listen** and **Transmitter** boxes.
+- **Audio routing:** see where your audio goes, and play what you hear on up
+  to four more devices, each with the main band, the sub band, both mixed,
+  or stereo.
+- **More in the EQ RACK:** a ten-band **GRAPHIC EQ**, four more EQ styles
+  and **MULTIBAND** up to ten bands.
+
+## In 1.0.6
 
 **The EQ RACK asks less of slower computers.** Its windows draw only what
 has changed, so an open EQ RACK leaves your computer free while nobody is
