@@ -32,7 +32,18 @@ from home there is the **TS-990S Remote Relay**: a small program on a
 Raspberry Pi or a Windows PC beside the radio that sends both receivers'
 sound to your laptop and your transmit audio back.
 
-## New in 1.0.7
+## New in 1.0.8
+
+- **FreeDV Reporter, as in FreeDV 3:** your sideband goes out with your
+  frequency and other stations' show over theirs; double-click a station
+  to tune to it on its sideband (USB-D for RADEV2), or **Request QSY** to
+  ask one to come to you. FreeDV 3's columns, **Centre** (Ctr MHz),
+  **Track**, filters on any column, the same shading, saved messages, and a
+  right-click to look a station up on QRZ.com, HamQTH or HamCall or turn
+  the antenna to it.
+- **Audio routing fits its window:** each added output now takes two lines.
+
+## In 1.0.7
 
 - **RADE V2 for FreeDV**, beside the RADE most stations use today: much
   narrower, better on weak signals, your callsign sent all through the
